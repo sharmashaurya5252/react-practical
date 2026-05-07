@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Like Button Toggle</title>
+
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f5f5f5;
+    }
+
+    #likeBtn {
+      font-size: 60px;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+  </style>
+</head> 
+
+<body>
+
+  
+  <button id="likeBtn">🤍</button>
+
+  <script>
+    
+    const likeBtn = document.getElementById("likeBtn");
+
+    
+    let liked = false;
+
+    
+    likeBtn.addEventListener("click", function () {
+
+      
+      liked = !liked;
+
+    
+      if (liked) {
+        likeBtn.textContent = "❤️";
+      } else {
+        likeBtn.textContent = "🤍";
+      }
+    });
+  </script>
+
+</body>
+</html>
